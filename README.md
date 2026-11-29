@@ -65,3 +65,5 @@ npm run package   # 产物：dist/PowerEdge-win32-x64/PowerEdge.exe
 ## 许可证
 
 MIT License
+tips：（cjj-bai真说）：可以随便改！！！！！！！！！！！！！！！！！！！
+
